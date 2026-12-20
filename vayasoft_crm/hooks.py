@@ -23,10 +23,10 @@ fixtures = [
 ]
 
 # ------------------------------------------------------------------
-# Scheduled Tasks (we will add the follow-up reminder here in Step 6)
+# Scheduled Tasks: daily follow-up ToDos for idle open opportunities
 # ------------------------------------------------------------------
-# scheduler_events = {
-#     "daily": [
-#         "vayasoft_crm.tasks.daily"
-#     ],
-# }
+scheduler_events = {
+    "daily": [
+        "vayasoft_crm.tasks.create_followup_todos",
+    ],
+}
