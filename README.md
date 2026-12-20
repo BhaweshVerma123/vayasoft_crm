@@ -8,6 +8,8 @@ first: a pipeline dashboard and automatic follow-up reminders.
 
 Built on standard Frappe and ERPNext. No core changes, no new doctypes.
 
+![Vayasoft CRM dashboard](docs/screenshots/dashboard.png)
+
 ## Features
 
 ### 1. Ready-made sales setup
@@ -33,6 +35,10 @@ plus a **Pipeline by Sales Stage** chart of open opportunities.
 
 Open it at `/desk/dashboard-view/Vayasoft CRM`.
 
+Every opportunity carries its value, sales stage, probability and expected closing date:
+
+![Opportunity with value and sales stage](docs/screenshots/opportunity.png)
+
 ### 3. Follow-up reminders
 Every day, Vayasoft CRM looks for open opportunities (status *Open* or *Replied*)
 that have not changed for **7 days** and creates a ToDo for the deal owner:
@@ -41,6 +47,8 @@ that have not changed for **7 days** and creates a ToDo for the deal owner:
 
 The ToDo is linked to the opportunity. A deal that already has an open follow-up
 ToDo is skipped, so nobody gets the same reminder twice.
+
+![Follow-up reminder on an idle opportunity](docs/screenshots/followup_reminder.png)
 
 ## Requirements
 
