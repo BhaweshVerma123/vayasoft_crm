@@ -1,0 +1,34 @@
+[
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "UTM Source",
+  "modified": "2026-12-14 20:10:17.095314",
+  "name": "Social Media",
+  "slug": null
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "UTM Source",
+  "modified": "2026-12-14 20:10:17.097887",
+  "name": "Referral",
+  "slug": null
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "UTM Source",
+  "modified": "2026-12-14 20:10:17.100014",
+  "name": "Email Campaign",
+  "slug": null
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "UTM Source",
+  "modified": "2026-12-14 20:10:14.157244",
+  "name": "Website",
+  "slug": null
+ }
+]

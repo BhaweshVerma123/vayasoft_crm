@@ -1,0 +1,37 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Opportunity Lost Reason",
+  "lost_reason": "Price too high",
+  "modified": "2026-12-14 20:10:17.203597",
+  "name": "Price too high"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Opportunity Lost Reason",
+  "lost_reason": "Chose a competitor",
+  "modified": "2026-12-14 20:10:17.228850",
+  "name": "Chose a competitor"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Opportunity Lost Reason",
+  "lost_reason": "No budget",
+  "modified": "2026-12-14 20:10:17.231287",
+  "name": "No budget"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Opportunity Lost Reason",
+  "lost_reason": "Requirement dropped",
+  "modified": "2026-12-14 20:10:17.236590",
+  "name": "Requirement dropped"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Opportunity Lost Reason",
+  "lost_reason": "No response",
+  "modified": "2026-12-14 20:10:17.240307",
+  "name": "No response"
+ }
+]

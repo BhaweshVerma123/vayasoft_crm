@@ -1,0 +1,58 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-12-14 14:49:14.974037",
+  "name": "Prospecting",
+  "stage_name": "Prospecting"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-12-14 14:49:14.987427",
+  "name": "Needs Analysis",
+  "stage_name": "Needs Analysis"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-12-14 14:49:14.990411",
+  "name": "Value Proposition",
+  "stage_name": "Value Proposition"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-12-14 14:49:14.992690",
+  "name": "Identifying Decision Makers",
+  "stage_name": "Identifying Decision Makers"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-12-14 14:49:14.994349",
+  "name": "Perception Analysis",
+  "stage_name": "Perception Analysis"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-12-14 14:49:14.995993",
+  "name": "Proposal/Price Quote",
+  "stage_name": "Proposal/Price Quote"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-12-14 14:49:14.997892",
+  "name": "Negotiation/Review",
+  "stage_name": "Negotiation/Review"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-12-14 14:49:14.985027",
+  "name": "Qualification",
+  "stage_name": "Qualification"
+ }
+]
